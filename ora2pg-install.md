@@ -50,7 +50,7 @@ Ora2pg使用过程中需要使用oracle客户端，因此要求使用oracle系�
 全新安装
 #### 配置概述
 Ora2pg配置项概要说明：
-具体配置项说明请参考 [http://ora2pg.darold.net/documentation.html](http://)
+具体配置项说明请参考 [http://ora2pg.darold.net/documentation.html](http://ora2pg.darold.net/documentation.html)
 
 |配置项|配置值|配置说明|
 |-|-|-|
