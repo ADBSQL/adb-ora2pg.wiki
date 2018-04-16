@@ -147,7 +147,7 @@ export PATH=$PATH:$ORACLE_HOME/bin:$ORACLE_HOME
 ```
 让环境变量生效
 ```shell
-source /ome/adb/.bash_profile
+source /home/adb/.bash_profile
 ```
 测试oracle连接
 ```shell
